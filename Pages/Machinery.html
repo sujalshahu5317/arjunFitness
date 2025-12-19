@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>machinery | SOS-Fitness</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+
+
+</head>
+<style>
+    .machinery-section{
+        padding: 5rem 5%;
+    }
+    .machinery-row{
+        display: flex;
+        align-items: center;
+        margin-bottom:  6rem;
+        gap: 3rem;
+    }
+    .machinery-row:nth-child(even){
+        flex-direction:row-reverse;
+    }
+    .machinery-content{
+        flex: 1;
+    }
+    .machinery.image{
+        flex: 1;
+        position:relative;
+    }
+    .machinery.image img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: var(--card-shadow);
+    }
+
+    .machinery-content h2 {
+        font-size: 2.2rem;
+        margin-bottom: 1.5rem;
+        color: var(--primary-color);
+    }
+
+    .machinery-content p {
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    .machinery-list {
+        margin-top: 2rem;
+    }
+
+    .machinery-list li {
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .machinery-list li i {
+        color: var(--primary-color);
+        margin-right: 1rem;
+    }
+    .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    .tech-item {
+        background-color: rgba(42, 157, 143, 0.1);
+        color: var(--primary-color);
+        padding: 0.5rem 1rem;
+        border-radius: 50px;
+        font-weight: 500;
+        font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+        .machinery-row, .machinery-row:nth-child(even) {
+            flex-direction: column;
+        }
+
+        .machinery-content {
+            text-align: center;
+        }
+
+        .machinery-list li {
+            justify-content: center;
+        }
+
+        .tech-stack {
+            justify-content: center;
+        }
+    }
+
+</style>
+
+<body>
+   
+    <!-- navigation -->
+    <nav class="navbar">
+        <div class="logo">
+        <span>SOS</span>FitNess<i class="fas fa-leaf pulse"></i>
+        </div>
+        <div class="nav-links">
+            <a href="../index.html" >Home</a>
+            <a href="Features.html">Features</a>
+            <a href="Machinery.html" class="active">Machinery</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+        <div class="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </div>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+    <!-- Page Header -->
+    <section class="page-header" data-aos="fade-up">
+        <h1>Advanced Machinery</h1>
+        <p>Gyms are equipped with a wide array of machines designed to cater to various fitness needs.</p>
+    </section>
+
+    <!-- Machinery content -->
+    <section class="machinery-section">
+        <!-- image1 -->
+        <div class="machinery-row" data-aos="fade-up">
+            <div class="machinery-content">
+                <h2>Machinery Equipment</h2>
+                <p>machines like leg press, chest press, shoulder press, and lat pulldown.</p>
+                <p>which help build muscle and increase power</p>
+                <div class="machinery-list">
+                    <ul>
+                        <li> <i class="fas fa-check-circle">Continuous data collection</i> </li>
+                        <li><i class="fas fa-check-circle"></i> Well Equiped machines.</li>
+                        <li><i class="fas fa-check-circle"></i> Protein and calories tracking.</li>
+                        <li><i class="fas fa-check-circle"></i> Advanced heavy machines.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="machinery-image" data-aos="zoom-in">
+                <img src="/images/machine1.jpeg" alt="electric machines" width="560vw">
+            </div>
+        </div>
+        <!-- image2 -->
+        <div class="machinery-row" data-aos="fade-up">
+            <div class="machinery-content">
+                <h2>Leg's extension machines</h2>
+                <p>Leg extension machines are essential for building strong legs and stronger knee joints</p>
+                <p>They allow controlled movements that directly target the front of the thighs, making them a favorite
+                    among athletes, bodybuilders, and fitness lovers.</p>
+                <div class="machinery-list">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i>
+                            Adjustability:</li>
+                        <li><i class="fas fa-check-circle"></i> Durability:</li>
+                        <li><i class="fas fa-check-circle"></i> Comfort: </li>
+                        <li><i class="fas fa-check-circle"></i> Versatility:</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="machinery image" data-aos="zoom-in">
+                <img src="/images/machine2.jpeg" alt="leg extension machine" width="560vw">
+            </div>
+        </div>
+        <!-- image3 -->
+        <div class="machinery-row" data-aos="fade-up">
+            <div class="machinery-content">
+                <h2>Abbs Machine</h2>
+                <p>Sit-Up Bench: A common equipment in gyms, adjustable for different angles to suit beginners or
+                    advanced users. </p>
+                <p>Abs Swing: A machine designed to work both the lower and upper halves of the abs.
+                    1</p>
+                <div class="machinery-list">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Sit-Up Bench:</li>
+                        <li><i class="fas fa-check-circle"></i>Ab Coaster: </li>
+                        <li><i class="fas fa-check-circle"></i> Various Ab Machines:</li>
+                        <li><i class="fas fa-check-circle"></i> Abs Swing:</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="machinery-image" data-aos="zoom-in">
+                <img src="/images/machine3.jpeg" alt="Abbs machine" width="560vw" height="400vh">
+            </div>
+        </div>
+        <!-- image4 -->
+        <div class="machinery-row" data-aos="fade-up">
+            <div class="machinery-content">
+                <h2>lats pull-down machine</h2>
+                <p>Lat pulldown machines are essential for upper body workouts, particularly targeting the latissimus
+                    dorsi muscles. </p>
+                <p>Types: There are various types of lat pulldown machines, including plate-loaded, lever, and
+                    selectorized machines, each with unique features and benefits</p>
+                <div class="machinery-list">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i>Plate-Loaded Lat Pulldown Machines </li>
+                        <li><i class="fas fa-check-circle"></i> Selectorized Lat Pulldown Machines</li>
+                        <li><i class="fas fa-check-circle"></i> Low Row Machines:</li>
+                        <li><i class="fas fa-check-circle"></i> Wall-Mounted Lat Pulldown Machines</li>
+                    </ul>
+                </div>
+               
+                <div class="tech-stack">
+                    <div class="tech-item">Power rack</div>
+                    <div class="tech-item">Bench</div>
+                    <div class="tech-item">Romen chair</div>
+                    <div class="tech-item">Power tower</div>
+                    <div class="tech-item">Treadmill</div>
+                </div>
+                 </div>
+                <div class="machinery-image" data-aos="zoom-in">
+                    <img src="/images/machine4.jpeg" alt="lats pull machine" width="560vw" height="500vh">
+                </div>
+        </div>
+    </section>
+<!-- footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>SOS</span>FitNess<i class="fas fa-leaf"></i>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Navigation</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="features.html">Features</a>
+                    <a href="Machinery.html">Machinery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="feature.html">feature</a>
+                    <a href="#">Documentation</a>
+                    <a href="#">Info</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sos-Fitness| -Next-Gen Fitness studio. ALL rights reserved.</p>
+        </div>
+    </footer>
+        <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
